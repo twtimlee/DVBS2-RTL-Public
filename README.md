@@ -17,7 +17,7 @@ DVBS2-RTL 是一套衛星通訊用的發射機和接收機。發射機把資料�
 
 衛星訊號會隨天氣和位置變強變弱。只用一種模式，訊號好時浪費速度，訊號差時又可能收不到。能隨時換模式，就可以在訊號好時傳快一點，訊號差時改用較慢但可靠的方式。這套電路把這件事做在實際的硬體上，並量出每種模式需要多好的訊號、能傳多快。
 
-這個頁面只介紹專案。我有完整版，包含全部電路原始碼、模擬測試和量測紀錄，但沒有公開。有興趣的話可以[聯絡我](https://github.com/twtimlee/DVBS2-RTL-Public/issues/new)。
+這個頁面只介紹專案。我有完整版，包含全部電路原始碼、模擬測試和量測紀錄，但沒有公開。有興趣的話可以寄信聯絡我：[timlee@muse.ai](mailto:timlee@muse.ai)。
 
 ![28 種傳輸模式的訊框錯誤率曲線，每條線在訊號夠好時急速下降](https://raw.githubusercontent.com/twtimlee/DVBS2-RTL-Public/images/fer-all-modes.png)
 
@@ -82,7 +82,7 @@ DVBS2-RTL 是一套衛星通訊用的發射機和接收機。發射機把資料�
 
 ## 聯絡
 
-想了解完整版，或有問題和建議，可以[開一個 Issue](https://github.com/twtimlee/DVBS2-RTL-Public/issues/new)。需要 GitHub 帳號。Issue 是公開的，請不要寫個人資料。
+想了解完整版，或有問題和建議，可以寄信到 [timlee@muse.ai](mailto:timlee@muse.ai)。
 
 ---
 
@@ -105,7 +105,7 @@ It follows DVB-S2, a standard used for satellite television and satellite data l
 
 A satellite signal gets stronger and weaker with weather and location. With a single fixed mode, speed is wasted when the signal is good and reception may fail when it is poor. Being able to change mode at any time means sending faster when the signal is good and switching to a slower, more reliable mode when it is not. This project does that in real hardware, and measures how good a signal each mode needs and how fast it runs.
 
-This page only introduces the project. I have the full version, with all the circuit source, simulation tests and measurement logs, but it is not public. If you are interested, you can [contact me](https://github.com/twtimlee/DVBS2-RTL-Public/issues/new).
+This page only introduces the project. I have the full version, with all the circuit source, simulation tests and measurement logs, but it is not public. If you are interested, email me at [timlee@muse.ai](mailto:timlee@muse.ai).
 
 ![Frame error rate curves of the 28 transmission modes, each falling steeply once the signal is good enough](https://raw.githubusercontent.com/twtimlee/DVBS2-RTL-Public/images/fer-all-modes.png)
 
@@ -170,4 +170,4 @@ This page only introduces the project. I have the full version, with all the cir
 
 ### Contact
 
-To ask about the full version, or to send a question or suggestion, [open an Issue](https://github.com/twtimlee/DVBS2-RTL-Public/issues/new). You need a GitHub account. Issues are visible to everyone, so please do not include personal data.
+To ask about the full version, or to send a question or suggestion, email [timlee@muse.ai](mailto:timlee@muse.ai).
